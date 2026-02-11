@@ -1,0 +1,50 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+        font-family: Comic sans-serif, sans-serif, sans-serif;
+        color: palevioletred; 
+        background-color: wheat;
+        margin: 0;
+        line-height: 1.7;
+        
+    }
+
+.site-header {
+    background: pink
+}
+
+main {
+    max-width: 900px;
+    margin: 24px auto;
+    padding: 0 20px 24px;
+}
+
+.card {
+
+}
+
+button {
+    background: lightblue;
+    color: palevioletred;
+    font-style: bold;
+    border-radius: 8px;
+    padding: 10px 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: yellow;
+}
+
+.site-header {
+    text-align: center;
+    padding: 16x;
+
+}
+
+footer {
+    text-align: center
+
+}

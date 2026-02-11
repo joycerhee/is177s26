@@ -1,0 +1,23 @@
+{
+  "name": "portfolio",
+  "version": "1.0.0",
+  "description": "Hello p. Williams",
+  "homepage": "https://github.com/joycerhee/is177s26#readme",
+  "bugs": {
+    "url": "https://github.com/joycerhee/is177s26/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/joycerhee/is177s26.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
